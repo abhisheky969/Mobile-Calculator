@@ -53,6 +53,22 @@ button{
     font-size: 20px;
     box-shadow: -8px -8px 15px rgba(255, 255, 255, 0.1);
     cursor: pointer;
+    transition: background-color 150ms ease, transform 80ms ease, box-shadow 150ms ease;
+}
+
+button:hover{
+    background: rgba(255,255,255,0.06);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+}
+
+button:active{
+    transform: translateY(0);
+    box-shadow: inset 0 3px 8px rgba(0,0,0,0.3);
+}
+
+.equalBtn:hover, .operator:hover{
+    background-color: #ff8f3a;
 }
 
 .equalBtn{
